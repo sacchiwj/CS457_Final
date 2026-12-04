@@ -76,21 +76,21 @@ done
 
 Then repeat with each software mitigation built in (same threshold, same core):
 ```bash
+# Intel lfence-style
 make clean && CFLAGS=-DINTEL_MITIGATION make
 for t in 50 70 90 110 130 150 180 220; do
-  taskset -c 2 ./spectre.out $t > spectre_sweep_will_intel_t${t}.txt
   echo "=== threshold $t ===" >> spectre_sweep_will_intel.txt
-  cat spectre_sweep_will_intel_t${t}.txt >> spectre_sweep_will_intel.txt
+  taskset -c 2 ./spectre.out $t >> spectre_sweep_will_intel.txt
 done
-rm spectre_sweep_will_intel_t*.txt
 
+# Linux kernel array_index_mask_nospec
 make clean && CFLAGS=-DLINUX_KERNEL_MITIGATION make
 for t in 50 70 90 110 130 150 180 220; do
-  taskset -c 2 ./spectre.out $t > spectre_sweep_will_kernel_t${t}.txt
   echo "=== threshold $t ===" >> spectre_sweep_will_kernel.txt
-  cat spectre_sweep_will_kernel_t${t}.txt >> spectre_sweep_will_kernel.txt
+  taskset -c 2 ./spectre.out $t >> spectre_sweep_will_kernel.txt
 done
-rm spectre_sweep_will_kernel_t*.txt
+
+# back to baseline binary
 make clean && make
 ```
 Run each configuration 2-3 times. Timing in a VM is noisy. Report what you
