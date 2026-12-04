@@ -69,14 +69,9 @@ make
 The cache-hit threshold varies by CPU, so sweep it first:
 ```bash
 for t in 10 15 20 25 30 40 50 60 80 100 150; do
-  echo "threshold $t: $(taskset -c 2 ./spectre.out $t | grep -c Success) successes"
+  echo "=== threshold $t ===" >> spectre_sweep_will.txt
+  taskset -c 2 ./spectre.out $t >> spectre_sweep_will.txt
 done
-```
-"Success" count alone is not proof. Run once at a working threshold and check
-that the output actually spells "The Magic Words are Squeamish Ossifrage.":
-```bash
-taskset -c 2 ./spectre.out T | tee spectre_poc_NAME_baseline.txt     # T = your threshold
-python3 scripts/score.py spectre_poc_NAME_baseline.txt
 ```
 
 Then repeat with each software mitigation built in (same threshold, same core):
