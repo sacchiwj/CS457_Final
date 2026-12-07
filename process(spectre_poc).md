@@ -69,8 +69,8 @@ make
 The cache-hit threshold varies by CPU, so sweep it first:
 ```bash
 for t in 10 15 20 25 30 40 50 60 80 100 150; do
-  echo "=== threshold $t ===" >> spectre_sweep_will.txt
-  taskset -c 2 ./spectre.out $t >> spectre_sweep_will.txt
+  echo "=== threshold $t ===" >> spectre_sweep_.txt
+  taskset -c 2 ./spectre.out $t >> spectre_sweep_.txt
 done
 ```
 
@@ -79,15 +79,15 @@ Then repeat with each software mitigation built in (same threshold, same core):
 # Intel lfence-style
 make clean && CFLAGS=-DINTEL_MITIGATION make
 for t in 50 70 90 110 130 150 180 220; do
-  echo "=== threshold $t ===" >> spectre_sweep_will_intel.txt
-  taskset -c 2 ./spectre.out $t >> spectre_sweep_will_intel.txt
+  echo "=== threshold $t ===" >> spectre_sweep__intel.txt
+  taskset -c 2 ./spectre.out $t >> spectre_sweep_NAME_intel.txt
 done
 
 # Linux kernel array_index_mask_nospec
 make clean && CFLAGS=-DLINUX_KERNEL_MITIGATION make
 for t in 50 70 90 110 130 150 180 220; do
-  echo "=== threshold $t ===" >> spectre_sweep_will_kernel.txt
-  taskset -c 2 ./spectre.out $t >> spectre_sweep_will_kernel.txt
+  echo "=== threshold $t ===" >> spectre_sweep_NAME_kernel.txt
+  taskset -c 2 ./spectre.out $t >> spectre_sweep_NAME_kernel.txt
 done
 
 # back to baseline binary
