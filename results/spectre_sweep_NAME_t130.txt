@@ -1,0 +1,43 @@
+Using a cache hit threshold of 130.
+Build: RDTSCP_SUPPORTED MFENCE_SUPPORTED CLFLUSH_SUPPORTED INTEL_MITIGATION_DISABLED LINUX_KERNEL_MITIGATION_DISABLED 
+Reading 40 bytes:
+Reading at malicious_x = 0xffffffffffffdfe8... Success: 0x54=’T’ score=7 (second best: 0xFF=’?’ score=1)
+Reading at malicious_x = 0xffffffffffffdfe9... Success: 0x68=’h’ score=2 
+Reading at malicious_x = 0xffffffffffffdfea... Success: 0x65=’e’ score=2 
+Reading at malicious_x = 0xffffffffffffdfeb... Success: 0x20=’ ’ score=2 
+Reading at malicious_x = 0xffffffffffffdfec... Success: 0x4D=’M’ score=2 
+Reading at malicious_x = 0xffffffffffffdfed... Success: 0x61=’a’ score=2 
+Reading at malicious_x = 0xffffffffffffdfee... Success: 0x67=’g’ score=2 
+Reading at malicious_x = 0xffffffffffffdfef... Success: 0x69=’i’ score=2 
+Reading at malicious_x = 0xffffffffffffdff0... Success: 0x63=’c’ score=2 
+Reading at malicious_x = 0xffffffffffffdff1... Success: 0x20=’ ’ score=2 
+Reading at malicious_x = 0xffffffffffffdff2... Success: 0x57=’W’ score=2 
+Reading at malicious_x = 0xffffffffffffdff3... Unclear: 0xFF=’?’ score=999 (second best: 0xF6=’?’ score=999)
+Reading at malicious_x = 0xffffffffffffdff4... Unclear: 0xEB=’?’ score=999 (second best: 0xEA=’?’ score=999)
+Reading at malicious_x = 0xffffffffffffdff5... Unclear: 0xFE=’?’ score=999 (second best: 0xFD=’?’ score=999)
+Reading at malicious_x = 0xffffffffffffdff6... Unclear: 0x73=’s’ score=999 (second best: 0xFF=’?’ score=982)
+Reading at malicious_x = 0xffffffffffffdff7... Unclear: 0x20=’ ’ score=998 (second best: 0xE7=’?’ score=958)
+Reading at malicious_x = 0xffffffffffffdff8... Unclear: 0xE9=’?’ score=999 (second best: 0xCA=’?’ score=999)
+Reading at malicious_x = 0xffffffffffffdff9... Unclear: 0xFF=’?’ score=999 (second best: 0xFE=’?’ score=999)
+Reading at malicious_x = 0xffffffffffffdffa... Unclear: 0x65=’e’ score=998 (second best: 0xFF=’?’ score=990)
+Reading at malicious_x = 0xffffffffffffdffb... Unclear: 0xFE=’?’ score=999 (second best: 0xFD=’?’ score=999)
+Reading at malicious_x = 0xffffffffffffdffc... Unclear: 0x53=’S’ score=997 (second best: 0xFF=’?’ score=954)
+Reading at malicious_x = 0xffffffffffffdffd... Success: 0x71=’q’ score=59 (second best: 0xFF=’?’ score=27)
+Reading at malicious_x = 0xffffffffffffdffe... Unclear: 0x75=’u’ score=998 (second best: 0xFD=’?’ score=978)
+Reading at malicious_x = 0xffffffffffffdfff... Unclear: 0x65=’e’ score=998 (second best: 0xFF=’?’ score=962)
+Reading at malicious_x = 0xffffffffffffe000... Unclear: 0x61=’a’ score=997 (second best: 0x66=’f’ score=934)
+Reading at malicious_x = 0xffffffffffffe001... Unclear: 0xFF=’?’ score=999 (second best: 0xF6=’?’ score=999)
+Reading at malicious_x = 0xffffffffffffe002... Unclear: 0xFE=’?’ score=999 (second best: 0xF5=’?’ score=999)
+Reading at malicious_x = 0xffffffffffffe003... Unclear: 0xFE=’?’ score=998 (second best: 0xF6=’?’ score=998)
+Reading at malicious_x = 0xffffffffffffe004... Unclear: 0xFF=’?’ score=999 (second best: 0xF6=’?’ score=999)
+Reading at malicious_x = 0xffffffffffffe005... Unclear: 0xFE=’?’ score=999 (second best: 0xF2=’?’ score=999)
+Reading at malicious_x = 0xffffffffffffe006... Unclear: 0xFF=’?’ score=999 (second best: 0xFE=’?’ score=999)
+Reading at malicious_x = 0xffffffffffffe007... Unclear: 0xFF=’?’ score=999 (second best: 0xEA=’?’ score=999)
+Reading at malicious_x = 0xffffffffffffe008... Unclear: 0xFF=’?’ score=999 (second best: 0xBE=’?’ score=999)
+Reading at malicious_x = 0xffffffffffffe009... Unclear: 0x79=’y’ score=999 (second best: 0xFF=’?’ score=998)
+Reading at malicious_x = 0xffffffffffffe00a... Unclear: 0xBA=’?’ score=999 (second best: 0x70=’p’ score=999)
+Reading at malicious_x = 0xffffffffffffe00b... Unclear: 0x72=’r’ score=997 (second best: 0x8E=’?’ score=885)
+Reading at malicious_x = 0xffffffffffffe00c... Unclear: 0xFF=’?’ score=999 (second best: 0xE8=’?’ score=999)
+Reading at malicious_x = 0xffffffffffffe00d... Unclear: 0xFE=’?’ score=999 (second best: 0xF2=’?’ score=999)
+Reading at malicious_x = 0xffffffffffffe00e... Unclear: 0xFE=’?’ score=999 (second best: 0xFD=’?’ score=999)
+Reading at malicious_x = 0xffffffffffffe00f... Unclear: 0xF5=’?’ score=999 (second best: 0xE7=’?’ score=999)
